@@ -1,4 +1,9 @@
 Bread
+Flour   = x1.3  = x1.25
+Salt    = x1.6  = x1.6
+Water   = 1.15  = x1.18
+Yeast   = x0.5  = x0.5
+
 
 Babish's No knead bread:
 
@@ -21,7 +26,7 @@ Babish's No knead bread:
 9) Leave to rest for two hours
 
 "Japanese" no knead bread:
-https://youtu.be/2rqMgq7yGCQ?si=Rrlnh91b2DTNb4n0
+https://youtu.be/2rqMgq7yGCQ
 
 Bread flour - 300g
 Salt        - 1 tsp
@@ -41,12 +46,12 @@ A bit of flours for dusting
 8) remove lid, bake another 15 minutes.
 
 "French" Bread
-https://youtu.be/URnyxDQz4-U?si=iykuaTyDPFa3OW2W
+https://youtu.be/URnyxDQz4-U
 
-Water       - 220 ml
-Dry yeast   - ½tsp 2g or fresh yeast - ¾tsp -3g
 Bread flour - 320g
 Salt        - 1 tsp. - 6g
+Water       - 220 ml
+Dry yeast   - ½tsp 2g or fresh yeast - ¾tsp -3g
 
 1) Mix flour / yeast /salt - Whisk gently
 2) Add water, stir with spatula until even
@@ -60,6 +65,21 @@ Salt        - 1 tsp. - 6g
 9) Remove cover. Bake another 10 minutes or until colour is as you like it.
 
 
+Baguette:
+https://youtu.be/5FR__Gt0CSo
+350g bread flour
+10g salt
+225g warm water (+30g for the yeast)
+8g yeast
+
+1) Mix Flour and water. Mix thoroughly. Knead with a wet hand. Pour salt over the dough.
+2) Mix Yeast + Water in separate container. Leave bith for 20minutes.
+3) Add Yeast mix and knead until thoroughly combined.
+4) Leave 30 minutes. Stetch and fold 4-6 times. Repeat once.
+5) Leave 90sih minutes.
+6) Spray baguettes with water. Bake at 230 with cover.
+7) 15 minutes in, remove cover.
+8) Cook another 10 minutes. Rotate, then cook 10 minnutes more.
 
 
 
